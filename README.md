@@ -171,3 +171,5 @@ Aspiring Data Analyst | Excel | SQL | Python | Power BI
 ---
 
 ⭐ If you find this project useful, consider giving it a star!
+<img width="1862" height="787" alt="image" src="https://github.com/user-attachments/assets/b61c365c-210b-4ee8-9cd7-9f6e6acfceb2" />
+
